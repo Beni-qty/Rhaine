@@ -20,15 +20,29 @@ export default function Home() {
       {/* PROJECT SECTION */}
       <div className="card shadow p-4">
         <h3>My System (Final Output)</h3>
-        <p className="mt-2">A ReactJS system with: Login, CRUD, Search, Table View, and Admin Dashboard.</p>
+        <p className="mt-2">A ReactJS system with:</p>
 
         <a
           href="https://beni-three.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
-          className="btn btn-primary mt-3"
+          className="btn btn-primary mt-2"
         >
           Open My System
+        </a>
+      </div>
+
+      <div className="card shadow p-4">
+        <h3>Mobile App</h3>
+        <p className="mt-2">Mobilea.</p>
+
+        <a
+          href="https://appetize.io/embed/b_clf3yzcnyyg5af25nlkyh7d7ty?device=pixel9pro&launchUrl=exp%3A%2F%2Fu.expo.dev%2F933fd9c0-1666-11e7-afca-d980795c5824%3Fruntime-version%3Dexposdk%253A54.0.0%26channel-name%3Dproduction%26snack%3D%2540beniqty%252Fbeniii%26snack-channel%3DzzkpVNdcpC&params=%7B%22EXDevMenuDisableAutoLaunch%22%3Atrue%2C%22EXKernelDisableNuxDefaultsKey%22%3Atrue%7D&appearance=dark&deviceColor=white&scale=auto&orientation=portrait&centered=both"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn btn-primary mt-3"
+        >
+          Open my apps
         </a>
       </div>
 
